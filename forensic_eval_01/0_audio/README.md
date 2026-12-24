@@ -8,7 +8,7 @@ Please apply for and download the ‘forensic_eval_01’ dataset from the offici
 https://forensic-voice-comparison.net/databases/#forensic_eval_01
 ```
 
-After obtaining the dataset, please place the audio files into folders as follows:
+After obtaining the dataset, please place the original and VADed recordings into folders as follows:
 
 ```text
 forensic_eval_01/
@@ -21,4 +21,4 @@ forensic_eval_01/
 
 Folders without the `_VADed` suffix correspond to the original dataset recordings.
 
-Folders with the `_VADed` suffix are voice-activity-detected versions for experiments involving pre-segmented or VAD-processed audio.
+Folders with the `_VADed` suffix are voice-activity-detected versions for the demo experiments.

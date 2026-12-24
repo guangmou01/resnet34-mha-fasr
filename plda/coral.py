@@ -47,7 +47,7 @@ class CORAL:
     def train(self,
               Xo: np.ndarray,
               Xt: np.ndarray,
-              floor: float = 0.5,
+              floor: float = 0.1,
               reg: float = 0.1,
               mean_alignment: bool = True,
               eps: float = 1e-12):
@@ -56,7 +56,7 @@ class CORAL:
         The CORAL++ algorithm is described in:
 
         Li, R., Zhang, W., & Chen, D. (2022).
-        The Coral++ Algorithm for Unsupervised Domain Adaptation of Speaker Recognition.
+        The CORAL++ Algorithm for Unsupervised Domain Adaptation of Speaker Recognition.
         2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 7172–7176.
         https://doi.org/10.1109/ICASSP43922.2022.9747792
 
