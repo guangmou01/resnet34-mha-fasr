@@ -7,7 +7,7 @@ def elub(ss_llr: np.ndarray,
          N_CLMR: float = 1,
          llr_threshold_step: float = 0.01) -> tuple:
     """
-    Calculate the Empirical Lower and Upper Boundaries (ELUB) in described in Vergeer et al. (2016).
+    Calculate the Empirical-lower-and-upper-boundaries (ELUB) described in Vergeer et al. (2016).
 
     reference:
     Vergeer, P., van Es, A., de Jongh, A., Alberink, I., & Stoel, R. (2016).
