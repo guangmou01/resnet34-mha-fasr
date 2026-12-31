@@ -5,9 +5,6 @@ import numpy as np
 
 class CORAL:
     def __init__(self):
-        """
-        Initialize the CORAL model.
-        """
         pass
 
     def sqrtm(self,
@@ -79,14 +76,10 @@ class CORAL:
             raise ValueError("Xo and Xt must both be 2D arrays.")
         if Xo.shape[1] != Xt.shape[1]:
             raise ValueError("Xo and Xt must have the same number of features.")
-        if Xo.shape[0] < 2 or Xt.shape[0] < 2:
-            raise ValueError("Xo and Xt must each contain at least 2 samples.")
         if floor < 0:
             raise ValueError("floor must be non-negative.")
         if reg <= 0:
             raise ValueError("reg must be positive.")
-        if eps <= 0:
-            raise ValueError("eps must be positive.")
 
         # Mean
         mu_o = np.mean(Xo, axis=0)
@@ -100,7 +93,7 @@ class CORAL:
         cov_o = np.cov(Xo_c, rowvar=False)
         cov_t = np.cov(Xt_c, rowvar=False)
 
-        # Symmetrize to reduce numerical drift
+        # Symmetrize
         cov_o = 0.5 * (cov_o + cov_o.T)
         cov_t = 0.5 * (cov_t + cov_t.T)
 

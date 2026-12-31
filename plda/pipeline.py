@@ -70,7 +70,7 @@ class pipeline:
         print("Number of feature dimensions:", features.shape[1])
 
         # 2. Training dimensions reduction
-        print("Step 2: Training dimensionality-reduction transformation.")
+        print("Step 2: Dimensions reduction.")
 
         PCA_V = None
         PCA_dim = None
@@ -133,7 +133,7 @@ class pipeline:
             raise ValueError(f"Unsupported length_transformation type: {length_transformation}.")
 
         # 6. Train TwoCovPLDA
-        print("Step 6: Training TwoCovPLDA.")
+        print("Step 6: Training two-covariance PLDA.")
 
         plda = TwoCovPLDA()
         plda_model = plda.train(y=labels, X=features_transformed, n_iter=em_iter)

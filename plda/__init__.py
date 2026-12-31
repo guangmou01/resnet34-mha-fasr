@@ -4,7 +4,7 @@
 PLDA backend for LR-based forensic comparison task
 
 This package contains a full backend pipeline for:
-Feature data -> (optional domain adaptation) -> dimensionality reduction -> centering -> whitening -> length transformation -> two-covariance PLDA
+Feature data -> (optional domain adaptation) -> dimensions reduction -> centering -> whitening -> length transformation -> two-covariance PLDA
 """
 
 from .lda import LDA
